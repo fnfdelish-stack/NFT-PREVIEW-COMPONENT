@@ -1,0 +1,105 @@
+
+/* .outfit {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+} */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(217, 54%, 11%);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+main{
+    width: 23rem;
+    background-color: hsl(216, 50%, 16%);
+    display: flex;
+    font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    padding: 20px;
+}
+.img1{
+    width: 20rem;
+    border-radius: 15px;
+}
+
+h3{
+    color: white;
+    font-weight: 400;
+    padding-top: 10px;
+    padding-bottom: 15px;
+}
+h3:hover{
+    color: cyan;
+    cursor: pointer;
+}
+.section2{
+    display: flex;
+    flex-direction: column;
+}
+.p1{
+    font-size: 13px;
+    color:hsl(215, 51%, 75%) ;
+    font-family: "Outfit", sans-serif;
+    padding-bottom: 20px;
+}
+
+.div2{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    padding-bottom: 15px;
+}
+.p2{
+    display: flex;
+    gap: 5px;
+    color: cyan;
+    font-size: 13px;
+}
+.p3{
+    display: flex;
+    gap: 3px;
+    font-size: 13px;
+}
+.div3{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding-top: 10px;
+    
+}
+.div3 img{
+    width:30px;
+    padding-top: 2px;
+}
+span{
+    color: white;
+}
+span:hover{
+    color: cyan;
+    cursor: pointer;
+}
+
+hr{
+    border: 1px solid hsl(215, 32%, 27%);
+}
+
